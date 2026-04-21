@@ -1,7 +1,3 @@
-Here is the complete English translation of the technical specification for Project Nexus: Generative Multiplayer Engine Protocol (GMEP) .
-
----
-
 Game Design Document (GDD) v0.9.3
 
 Project Title: Project Nexus: Generative Multiplayer Engine Protocol (GMEP)
